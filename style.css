@@ -1,0 +1,257 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: url("img/img-feiraporto.png ");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height:100vh;
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    color:white;
+}
+
+.card{
+    width:100%;
+    max-width:500px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:35px;
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0px 8px 25px rgba(0,0,0,0.4);
+}
+
+h1,h2{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+input, textarea, select{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:none;
+    border-radius:10px;
+    background:#e2e8f0;
+    color:black;
+    font-size:15px;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#0ea5e9;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0284c7;
+    transform:scale(1.03);
+}
+
+.menu{
+    width:100%;
+    background:#0ea5e9;
+    padding:18px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+    background:white;
+    color:black;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+table th{
+    background:#0ea5e9;
+    color:white;
+}
+
+table td, table th{
+    padding:12px;
+    border:1px solid #ccc;
+    text-align:center;
+}
+
+.footer{
+    width:100%;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    color:#cbd5e1;
+    font-size:14px;
+}
+
+
+/* Ajustes para tabelas maiores dos produtos */
+.conteudo{
+    padding:20px;
+    overflow-x:auto;
+    color:white;
+}
+
+td a{
+    color:#0284c7;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+td a:hover{
+    text-decoration:underline;
+}
+
+select{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:none;
+    border-radius:10px;
+    background:#e2e8f0;
+    color:black;
+    font-size:15px;
+}
+
+/* Imagens dos produtos */
+.imagem-tabela{
+    width:80px;
+    height:80px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.imagem-preview-produto{
+    width:100%;
+    max-height:220px;
+    object-fit:cover;
+    border-radius:12px;
+    margin-bottom:18px;
+}
+
+.grade-produtos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+    margin-top:25px;
+}
+
+.card-produto{
+    background:rgba(255,255,255,0.9);
+    color:#111827;
+    border-radius:18px;
+    padding:20px;
+    box-shadow:0px 8px 25px rgba(0,0,0,0.35);
+}
+
+.card-produto h2{
+    color:#0f172a;
+    margin-top:15px;
+    margin-bottom:15px;
+}
+
+.card-produto p{
+    margin-bottom:10px;
+    line-height:1.4;
+}
+
+.imagem-produto{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:14px;
+}
+
+.sem-imagem{
+    width:100%;
+    height:180px;
+    border-radius:14px;
+    background:#cbd5e1;
+    color:#334155;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+
+/* Barra de pesquisa */
+.form-pesquisa{
+    width:100%;
+    max-width:900px;
+    margin:0 auto 25px auto;
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.form-pesquisa input{
+    margin-bottom:0;
+    flex:1;
+}
+
+.form-pesquisa button{
+    width:auto;
+    padding:14px 22px;
+}
+
+.botao-limpar{
+    background:#64748b;
+    color:white;
+    padding:14px 22px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.botao-limpar:hover{
+    background:#475569;
+}
+
+.resultado-pesquisa{
+    text-align:center;
+    margin-bottom:20px;
+    color:white;
+}
+
+@media(max-width:700px){
+    .form-pesquisa{
+        flex-direction:column;
+    }
+
+    .form-pesquisa button,
+    .botao-limpar{
+        width:100%;
+        text-align:center;
+    }
+}
